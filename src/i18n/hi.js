@@ -166,7 +166,7 @@ const hi = {
     got: 'प्राप्त',
     tech_stack: 'तकनीकी स्टैक',
     frontend: 'React + Vite + Tailwind CSS',
-    backend: 'Node.js + Express + SQLite',
+    backend: 'Firebase Firestore',
     charts: 'Recharts',
     pdf: 'PDFKit',
   },

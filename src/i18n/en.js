@@ -166,7 +166,7 @@ const en = {
     got: 'Got',
     tech_stack: 'Tech Stack',
     frontend: 'React + Vite + Tailwind CSS',
-    backend: 'Node.js + Express + SQLite',
+    backend: 'Firebase Firestore',
     charts: 'Recharts',
     pdf: 'PDFKit',
   },

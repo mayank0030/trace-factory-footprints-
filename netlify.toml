@@ -3,8 +3,12 @@
   publish = "dist"
 
 [build.environment]
-  VITE_SUPABASE_URL = "https://dnwdxjyhywnvrlgmgzcv.supabase.co"
-  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRud2R4anloeXdudnJsZ21nemN2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzkxNTcwOTUsImV4cCI6MjA5NDczMzA5NX0.GSwVtdF_pU25rhSDFHw6b13uJLh5Bu32S5xdkZZVhwc"
+  VITE_FIREBASE_API_KEY = "AIzaSyA1rvLaImKJI7KShSEjGfaqt9JBwKPCsks"
+  VITE_FIREBASE_AUTH_DOMAIN = "trace-29376.firebaseapp.com"
+  VITE_FIREBASE_PROJECT_ID = "trace-29376"
+  VITE_FIREBASE_STORAGE_BUCKET = "trace-29376.firebasestorage.app"
+  VITE_FIREBASE_MESSAGING_SENDER_ID = "87373747790"
+  VITE_FIREBASE_APP_ID = "1:87373747790:web:c13b425d89d0e59203151f"
 
 [[redirects]]
   from = "/*"
